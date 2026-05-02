@@ -1,0 +1,100 @@
+{
+  "info": {
+    "name": "Backend Evaluation",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    },
+    {
+      "key": "evaluationBaseUrl",
+      "value": "http://20.207.122.201/evaluation-service"
+    },
+    {
+      "key": "accessToken",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Local - Depots",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/depots",
+          "host": ["{{baseUrl}}"],
+          "path": ["depots"]
+        }
+      }
+    },
+    {
+      "name": "Local - Vehicles",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/vehicles",
+          "host": ["{{baseUrl}}"],
+          "path": ["vehicles"]
+        }
+      }
+    },
+    {
+      "name": "Local - Schedule",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/schedule",
+          "host": ["{{baseUrl}}"],
+          "path": ["schedule"]
+        }
+      }
+    },
+    {
+      "name": "Local - Raw Notifications",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/notifications/raw",
+          "host": ["{{baseUrl}}"],
+          "path": ["notifications", "raw"]
+        }
+      }
+    },
+    {
+      "name": "Local - Notifications",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/notifications",
+          "host": ["{{baseUrl}}"],
+          "path": ["notifications"]
+        }
+      }
+    },
+    {
+      "name": "Local - Priority Notifications",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{baseUrl}}/notifications/priority?limit=10",
+          "host": ["{{baseUrl}}"],
+          "path": ["notifications", "priority"],
+          "query": [
+            {
+              "key": "limit",
+              "value": "10"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
